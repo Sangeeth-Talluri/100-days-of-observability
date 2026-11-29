@@ -19,7 +19,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 7 — Instrumentation: manual vs automatic
 - [x] Day 8 — The terms map: observability vs monitoring vs APM vs logging
 - [x] Day 9 — The observability lifecycle: collect → ship → store → query → visualize → alert
-- [ ] Day 10 — Cardinality: the one concept that decides your power and your bill
+- [x] Day 10 — Cardinality: the one concept that decides your power and your bill
 
 ## Phase 2 — Metrics (Days 11–25): Numbers that tell the truth
 
