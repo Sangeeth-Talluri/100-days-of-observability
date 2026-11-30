@@ -23,7 +23,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 
 ## Phase 2 — Metrics (Days 11–25): Numbers that tell the truth
 
-- [ ] Day 11 — Metrics deep dive: samples, labels, and time series
+- [x] Day 11 — Metrics deep dive: samples, labels, and time series
 - [ ] Day 12 — Metric types: counter, gauge, histogram, summary
 - [ ] Day 13 — Prometheus: architecture and the pull model
 - [ ] Day 14 — PromQL basics: instant vectors, ranges, and rate()

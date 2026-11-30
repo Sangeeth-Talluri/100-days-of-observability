@@ -31,7 +31,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 8 — The terms map: observability vs monitoring vs APM vs logging](days/day-008-the-terms-map/README.md)
 - ✅ [Day 9 — The observability lifecycle: collect → ship → store → query → visualize → alert](days/day-009-the-observability-lifecycle/README.md)
 - ✅ [Day 10 — Cardinality: the one concept that decides your power and your bill](days/day-010-cardinality/README.md)
-- Day 11 — Metrics deep dive: samples, labels, and time series *(tomorrow)*
+- ✅ [Day 11 — Metrics deep dive: samples, labels, and time series](days/day-011-metrics-deep-dive/README.md)
+- Day 12 — Metric types: counter, gauge, histogram, summary *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
