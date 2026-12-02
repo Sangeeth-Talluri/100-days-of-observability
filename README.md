@@ -33,7 +33,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 10 — Cardinality: the one concept that decides your power and your bill](days/day-010-cardinality/README.md)
 - ✅ [Day 11 — Metrics deep dive: samples, labels, and time series](days/day-011-metrics-deep-dive/README.md)
 - ✅ [Day 12 — Metric types: counter, gauge, histogram, summary](days/day-012-metric-types/README.md)
-- Day 13 — Prometheus: architecture and the pull model *(tomorrow)*
+- ✅ [Day 13 — Prometheus: architecture and the pull model](days/day-013-prometheus/README.md)
+- Day 14 — PromQL basics: instant vectors, ranges, and rate() *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
