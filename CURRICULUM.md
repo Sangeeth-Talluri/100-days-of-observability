@@ -28,7 +28,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 13 — Prometheus: architecture and the pull model
 - [x] Day 14 — PromQL basics: instant vectors, ranges, and rate()
 - [x] Day 15 — PromQL advanced: aggregations, joins, and recording rules
-- [ ] Day 16 — Exporters: node_exporter and the exporter pattern
+- [x] Day 16 — Exporters: node_exporter and the exporter pattern
 - [ ] Day 17 — Pushgateway, and push vs pull trade-offs
 - [ ] Day 18 — Service discovery and relabeling in Prometheus
 - [ ] Day 19 — Alertmanager: routing, grouping, and silences

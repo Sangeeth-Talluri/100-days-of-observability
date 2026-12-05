@@ -36,7 +36,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 13 — Prometheus: architecture and the pull model](days/day-013-prometheus/README.md)
 - ✅ [Day 14 — PromQL basics: instant vectors, ranges, and rate()](days/day-014-promql-basics/README.md)
 - ✅ [Day 15 — PromQL advanced: aggregations, joins, and recording rules](days/day-015-promql-advanced/README.md)
-- Day 16 — Exporters: node_exporter and the exporter pattern *(tomorrow)*
+- ✅ [Day 16 — Exporters: node_exporter and the exporter pattern](days/day-016-exporters-node-exporter/README.md)
+- Day 17 — Pushgateway, and push vs pull trade-offs *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
