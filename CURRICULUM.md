@@ -30,7 +30,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 15 — PromQL advanced: aggregations, joins, and recording rules
 - [x] Day 16 — Exporters: node_exporter and the exporter pattern
 - [x] Day 17 — Pushgateway, and push vs pull trade-offs
-- [ ] Day 18 — Service discovery and relabeling in Prometheus
+- [x] Day 18 — Service discovery and relabeling in Prometheus
 - [ ] Day 19 — Alertmanager: routing, grouping, and silences
 - [ ] Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods
 - [ ] Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir
