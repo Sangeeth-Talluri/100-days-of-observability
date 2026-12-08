@@ -39,7 +39,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 16 — Exporters: node_exporter and the exporter pattern](days/day-016-exporters-node-exporter/README.md)
 - ✅ [Day 17 — Pushgateway, and push vs pull trade-offs](days/day-017-pushgateway-push-vs-pull/README.md)
 - ✅ [Day 18 — Service discovery and relabeling in Prometheus](days/day-018-service-discovery-and-relabeling/README.md)
-- Day 19 — Alertmanager: routing, grouping, and silences *(tomorrow)*
+- ✅ [Day 19 — Alertmanager: routing, grouping, and silences](days/day-019-alertmanager-routing-grouping-silences/README.md)
+- Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
