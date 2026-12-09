@@ -32,7 +32,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 17 — Pushgateway, and push vs pull trade-offs
 - [x] Day 18 — Service discovery and relabeling in Prometheus
 - [x] Day 19 — Alertmanager: routing, grouping, and silences
-- [ ] Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods
+- [x] Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods
 - [ ] Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir
 - [ ] Day 22 — Prometheus federation
 - [ ] Day 23 — Prometheus sharding and horizontal scaling
