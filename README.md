@@ -41,7 +41,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 18 — Service discovery and relabeling in Prometheus](days/day-018-service-discovery-and-relabeling/README.md)
 - ✅ [Day 19 — Alertmanager: routing, grouping, and silences](days/day-019-alertmanager-routing-grouping-silences/README.md)
 - ✅ [Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods](days/day-020-writing-good-alerts/README.md)
-- Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir *(tomorrow)*
+- ✅ [Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir](days/day-021-long-term-metric-storage/README.md)
+- Day 22 — Prometheus federation *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
