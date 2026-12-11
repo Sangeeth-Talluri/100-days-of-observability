@@ -34,7 +34,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 19 — Alertmanager: routing, grouping, and silences
 - [x] Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods
 - [x] Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir
-- [ ] Day 22 — Prometheus federation
+- [x] Day 22 — Prometheus federation
 - [ ] Day 23 — Prometheus sharding and horizontal scaling
 - [ ] Day 24 — Google Managed Service for Prometheus
 - [ ] Day 25 — Amazon Managed Service for Prometheus and Azure Monitor managed Prometheus
