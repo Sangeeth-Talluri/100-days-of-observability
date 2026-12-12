@@ -43,7 +43,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 20 — Writing good alerts: symptoms vs causes, RED and USE methods](days/day-020-writing-good-alerts/README.md)
 - ✅ [Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir](days/day-021-long-term-metric-storage/README.md)
 - ✅ [Day 22 — Prometheus federation](days/day-022-prometheus-federation/README.md)
-- Day 23 — Prometheus sharding and horizontal scaling *(tomorrow)*
+- ✅ [Day 23 — Prometheus sharding and horizontal scaling](days/day-023-prometheus-sharding-and-horizontal-scaling/README.md)
+- Day 24 — Google Managed Service for Prometheus *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
