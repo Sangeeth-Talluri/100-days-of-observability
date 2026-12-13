@@ -36,7 +36,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 21 — Long-term metric storage: Thanos, Cortex, and Mimir
 - [x] Day 22 — Prometheus federation
 - [x] Day 23 — Prometheus sharding and horizontal scaling
-- [ ] Day 24 — Google Managed Service for Prometheus
+- [x] Day 24 — Google Managed Service for Prometheus
 - [ ] Day 25 — Amazon Managed Service for Prometheus and Azure Monitor managed Prometheus
 
 ## Phase 3 — Logs (Days 26–38): The story in words
