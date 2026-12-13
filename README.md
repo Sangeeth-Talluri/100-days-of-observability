@@ -45,7 +45,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 22 — Prometheus federation](days/day-022-prometheus-federation/README.md)
 - ✅ [Day 23 — Prometheus sharding and horizontal scaling](days/day-023-prometheus-sharding-and-horizontal-scaling/README.md)
 - ✅ [Day 24 — Google Managed Service for Prometheus](days/day-024-google-managed-service-for-prometheus/README.md)
-- Day 25 — Amazon Managed Service for Prometheus and Azure Monitor managed Prometheus *(tomorrow)*
+- ✅ [Day 25 — Amazon Managed Service for Prometheus and Azure Monitor managed Prometheus](days/day-025-amazon-managed-prometheus-and-azure-monitor/README.md)
+- Day 26 — Logs deep dive: what makes a good log line *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
