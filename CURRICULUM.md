@@ -41,7 +41,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 
 ## Phase 3 — Logs (Days 26–38): The story in words
 
-- [ ] Day 26 — Logs deep dive: what makes a good log line
+- [x] Day 26 — Logs deep dive: what makes a good log line
 - [ ] Day 27 — Structured logging (JSON) and log levels done right
 - [ ] Day 28 — Log aggregation architecture: agents, shippers, and sinks
 - [ ] Day 29 — Loki: log aggregation, the Prometheus way
