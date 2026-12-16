@@ -48,7 +48,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 25 — Amazon Managed Service for Prometheus and Azure Monitor managed Prometheus](days/day-025-amazon-managed-prometheus-and-azure-monitor/README.md)
 - ✅ [Day 26 — Logs deep dive: what makes a good log line](days/day-026-logs-deep-dive/README.md)
 - ✅ [Day 27 — Structured logging (JSON) and log levels done right](days/day-027-structured-logging-and-log-levels/README.md)
-- Day 28 — Log aggregation architecture: agents, shippers, and sinks *(tomorrow)*
+- ✅ [Day 28 — Log aggregation architecture: agents, shippers, and sinks](days/day-028-log-aggregation-architecture/README.md)
+- Day 29 — Loki: log aggregation, the Prometheus way *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 

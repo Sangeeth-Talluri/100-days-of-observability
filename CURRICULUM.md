@@ -43,7 +43,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 
 - [x] Day 26 — Logs deep dive: what makes a good log line
 - [x] Day 27 — Structured logging (JSON) and log levels done right
-- [ ] Day 28 — Log aggregation architecture: agents, shippers, and sinks
+- [x] Day 28 — Log aggregation architecture: agents, shippers, and sinks
 - [ ] Day 29 — Loki: log aggregation, the Prometheus way
 - [ ] Day 30 — Collecting logs with Promtail and Grafana Alloy
 - [ ] Day 31 — LogQL: querying logs like metrics
