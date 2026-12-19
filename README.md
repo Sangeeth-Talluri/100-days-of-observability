@@ -51,7 +51,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 28 — Log aggregation architecture: agents, shippers, and sinks](days/day-028-log-aggregation-architecture/README.md)
 - ✅ [Day 29 — Loki: log aggregation, the Prometheus way](days/day-029-loki/README.md)
 - ✅ [Day 30 — Collecting logs with Promtail and Grafana Alloy](days/day-030-collecting-logs-with-promtail-and-grafana-alloy/README.md)
-- Day 31 — LogQL: querying logs like metrics *(tomorrow)*
+- ✅ [Day 31 — LogQL: querying logs like metrics](days/day-031-logql-querying-logs-like-metrics/README.md)
+- Day 32 — Elasticsearch and OpenSearch for logs *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
