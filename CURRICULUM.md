@@ -47,7 +47,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 29 — Loki: log aggregation, the Prometheus way
 - [x] Day 30 — Collecting logs with Promtail and Grafana Alloy
 - [x] Day 31 — LogQL: querying logs like metrics
-- [ ] Day 32 — Elasticsearch and OpenSearch for logs
+- [x] Day 32 — Elasticsearch and OpenSearch for logs
 - [ ] Day 33 — Fluent Bit and Fluentd: log pipelines
 - [ ] Day 34 — Log sinks: routing logs in GCP, AWS, and Azure
 - [ ] Day 35 — Log sampling, filtering, and cost control
