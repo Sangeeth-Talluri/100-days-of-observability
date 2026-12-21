@@ -53,7 +53,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 30 — Collecting logs with Promtail and Grafana Alloy](days/day-030-collecting-logs-with-promtail-and-grafana-alloy/README.md)
 - ✅ [Day 31 — LogQL: querying logs like metrics](days/day-031-logql-querying-logs-like-metrics/README.md)
 - ✅ [Day 32 — Elasticsearch and OpenSearch for logs](days/day-032-elasticsearch-and-opensearch-for-logs/README.md)
-- Day 33 — Fluent Bit and Fluentd: log pipelines *(tomorrow)*
+- ✅ [Day 33 — Fluent Bit and Fluentd: log pipelines](days/day-033-fluent-bit-and-fluentd-log-pipelines/README.md)
+- Day 34 — Log sinks: routing logs in GCP, AWS, and Azure *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
