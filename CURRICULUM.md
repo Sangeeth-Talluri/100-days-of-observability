@@ -50,7 +50,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 32 — Elasticsearch and OpenSearch for logs
 - [x] Day 33 — Fluent Bit and Fluentd: log pipelines
 - [x] Day 34 — Log sinks: routing logs in GCP, AWS, and Azure
-- [ ] Day 35 — Log sampling, filtering, and cost control
+- [x] Day 35 — Log sampling, filtering, and cost control
 - [ ] Day 36 — Correlation: tying logs to traces and metrics
 - [ ] Day 37 — Parsing and transforming logs in the pipeline
 - [ ] Day 38 — Log-based metrics and log alerting
