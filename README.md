@@ -56,7 +56,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 33 — Fluent Bit and Fluentd: log pipelines](days/day-033-fluent-bit-and-fluentd-log-pipelines/README.md)
 - ✅ [Day 34 — Log sinks: routing logs in GCP, AWS, and Azure](days/day-034-log-sinks-routing-logs-in-gcp-aws-and-azure/README.md)
 - ✅ [Day 35 — Log sampling, filtering, and cost control](days/day-035-log-sampling-filtering-and-cost-control/README.md)
-- Day 36 — Correlation: tying logs to traces and metrics *(tomorrow)*
+- ✅ [Day 36 — Correlation: tying logs to traces and metrics](days/day-036-correlation-tying-logs-to-traces-and-metrics/README.md)
+- Day 37 — Parsing and transforming logs in the pipeline *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
