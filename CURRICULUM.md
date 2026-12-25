@@ -52,7 +52,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 34 — Log sinks: routing logs in GCP, AWS, and Azure
 - [x] Day 35 — Log sampling, filtering, and cost control
 - [x] Day 36 — Correlation: tying logs to traces and metrics
-- [ ] Day 37 — Parsing and transforming logs in the pipeline
+- [x] Day 37 — Parsing and transforming logs in the pipeline
 - [ ] Day 38 — Log-based metrics and log alerting
 
 ## Phase 4 — Traces (Days 39–50): Following one request end to end
