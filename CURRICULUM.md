@@ -53,7 +53,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 35 — Log sampling, filtering, and cost control
 - [x] Day 36 — Correlation: tying logs to traces and metrics
 - [x] Day 37 — Parsing and transforming logs in the pipeline
-- [ ] Day 38 — Log-based metrics and log alerting
+- [x] Day 38 — Log-based metrics and log alerting
 
 ## Phase 4 — Traces (Days 39–50): Following one request end to end
 
