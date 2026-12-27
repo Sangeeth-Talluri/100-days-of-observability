@@ -59,7 +59,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 36 — Correlation: tying logs to traces and metrics](days/day-036-correlation-tying-logs-to-traces-and-metrics/README.md)
 - ✅ [Day 37 — Parsing and transforming logs in the pipeline](days/day-037-parsing-and-transforming-logs-in-the-pipeline/README.md)
 - ✅ [Day 38 — Log-based metrics and log alerting](days/day-038-log-based-metrics-and-log-alerting/README.md)
-- Day 39 — Distributed tracing: why microservices need it *(tomorrow)*
+- ✅ [Day 39 — Distributed tracing: why microservices need it](days/day-039-distributed-tracing/README.md)
+- Day 40 — Spans, traces, and context propagation (W3C traceparent) *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 

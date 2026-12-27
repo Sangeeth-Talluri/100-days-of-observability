@@ -57,7 +57,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 
 ## Phase 4 — Traces (Days 39–50): Following one request end to end
 
-- [ ] Day 39 — Distributed tracing: why microservices need it
+- [x] Day 39 — Distributed tracing: why microservices need it
 - [ ] Day 40 — Spans, traces, and context propagation (W3C traceparent)
 - [ ] Day 41 — Sampling strategies: head-based, tail-based, and why it matters
 - [ ] Day 42 — Jaeger: the tracing backend basics
