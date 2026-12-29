@@ -61,7 +61,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 38 — Log-based metrics and log alerting](days/day-038-log-based-metrics-and-log-alerting/README.md)
 - ✅ [Day 39 — Distributed tracing: why microservices need it](days/day-039-distributed-tracing/README.md)
 - ✅ [Day 40 — Spans, traces, and context propagation (W3C traceparent)](days/day-040-spans-traces-and-context-propagation/README.md)
-- Day 41 — Sampling strategies: head-based, tail-based, and why it matters *(tomorrow)*
+- ✅ [Day 41 — Sampling strategies: head-based, tail-based, and why it matters](days/day-041-sampling-strategies/README.md)
+- Day 42 — Jaeger: the tracing backend basics *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
