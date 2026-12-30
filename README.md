@@ -62,7 +62,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 39 — Distributed tracing: why microservices need it](days/day-039-distributed-tracing/README.md)
 - ✅ [Day 40 — Spans, traces, and context propagation (W3C traceparent)](days/day-040-spans-traces-and-context-propagation/README.md)
 - ✅ [Day 41 — Sampling strategies: head-based, tail-based, and why it matters](days/day-041-sampling-strategies/README.md)
-- Day 42 — Jaeger: the tracing backend basics *(tomorrow)*
+- ✅ [Day 42 — Jaeger: the tracing backend basics](days/day-042-jaeger/README.md)
+- Day 43 — Grafana Tempo: trace storage at scale, cheaply *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 

@@ -60,7 +60,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 39 — Distributed tracing: why microservices need it
 - [x] Day 40 — Spans, traces, and context propagation (W3C traceparent)
 - [x] Day 41 — Sampling strategies: head-based, tail-based, and why it matters
-- [ ] Day 42 — Jaeger: the tracing backend basics
+- [x] Day 42 — Jaeger: the tracing backend basics
 - [ ] Day 43 — Grafana Tempo: trace storage at scale, cheaply
 - [ ] Day 44 — Zipkin and the tracing ecosystem story
 - [ ] Day 45 — OpenTelemetry Collector: the pipeline engine
