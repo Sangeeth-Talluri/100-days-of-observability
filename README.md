@@ -64,7 +64,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 41 — Sampling strategies: head-based, tail-based, and why it matters](days/day-041-sampling-strategies/README.md)
 - ✅ [Day 42 — Jaeger: the tracing backend basics](days/day-042-jaeger/README.md)
 - ✅ [Day 43 — Grafana Tempo: trace storage at scale, cheaply](days/day-043-grafana-tempo/README.md)
-- Day 44 — Zipkin and the tracing ecosystem story *(tomorrow)*
+- ✅ [Day 44 — Zipkin and the tracing ecosystem story](days/day-044-zipkin/README.md)
+- Day 45 — OpenTelemetry Collector: the pipeline engine *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 

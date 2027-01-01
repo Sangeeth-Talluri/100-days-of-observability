@@ -62,7 +62,7 @@ Progress is tracked by the checkboxes. The daily lesson lives in `days/day-NNN-t
 - [x] Day 41 — Sampling strategies: head-based, tail-based, and why it matters
 - [x] Day 42 — Jaeger: the tracing backend basics
 - [x] Day 43 — Grafana Tempo: trace storage at scale, cheaply
-- [ ] Day 44 — Zipkin and the tracing ecosystem story
+- [x] Day 44 — Zipkin and the tracing ecosystem story
 - [ ] Day 45 — OpenTelemetry Collector: the pipeline engine
 - [ ] Day 46 — OTLP: the protocol that moves telemetry
 - [ ] Day 47 — Auto-instrumentation with OpenTelemetry SDKs
