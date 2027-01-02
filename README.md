@@ -65,7 +65,8 @@ Every day, one topic, in a proper learning sequence. Every topic is explained **
 - ✅ [Day 42 — Jaeger: the tracing backend basics](days/day-042-jaeger/README.md)
 - ✅ [Day 43 — Grafana Tempo: trace storage at scale, cheaply](days/day-043-grafana-tempo/README.md)
 - ✅ [Day 44 — Zipkin and the tracing ecosystem story](days/day-044-zipkin/README.md)
-- Day 45 — OpenTelemetry Collector: the pipeline engine *(tomorrow)*
+- ✅ [Day 45 — OpenTelemetry Collector: the pipeline engine](days/day-045-opentelemetry-collector/README.md)
+- Day 46 — OTLP: the protocol that moves telemetry *(tomorrow)*
 
 *(One new day is added every morning. The index and the curriculum checkboxes are updated with each day.)*
 
